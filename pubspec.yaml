@@ -1,0 +1,56 @@
+name: forge_ai
+description: "A new Flutter project."
+publish_to: 'none' # Prevents accidental publishing to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0 # نسخه اصلاح‌شده و معتبر Dart SDK
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  
+  # مدیریت استیت (سبک و قدرتمند)
+  flutter_riverpod: ^2.6.1
+  
+  # ارتباط با شبکه
+  dio: ^5.7.0
+  
+  # انتخاب فایل و فولدر
+  file_selector: ^1.0.3 
+  
+  # نمایش مارک‌داون و کد (برای پاسخ‌های هوش مصنوعی)
+  flutter_markdown: ^0.7.4+3
+  flutter_highlight: ^0.7.0   
+  
+  # ذخیره‌سازی محلی (دیتابیس فوق‌سریع Isar)
+  isar: ^3.1.0+1
+  isar_flutter_libs: ^3.1.0+1
+  
+  # آیکون‌های زیبا و مدرن
+  lucide_icons: ^0.257.0
+
+  # مدیریت مسیرها و فرمت‌بندی
+  path: ^1.9.0
+  intl: ^0.20.3
+  google_fonts: ^8.2.1
+  shared_preferences: ^2.5.6
+  window_manager: ^0.6.0
+  provider: ^6.1.5+1
+  flutter_localizations:
+    sdk: flutter
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.8
+  hive_generator: ^2.0.1
+
+flutter:
+  uses-material-design: true
